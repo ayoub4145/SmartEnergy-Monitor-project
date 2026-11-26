@@ -1,0 +1,20 @@
+
+# Secrets
+.env
+*.pem
+*.key
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Données et modèles locaux
+data/raw/
+ml/artifacts/
+mlruns/
+mlartifacts/
+
+# dbt
+warehouse/target/
+warehouse/logs/
