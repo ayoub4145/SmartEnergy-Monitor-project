@@ -1,0 +1,274 @@
+[0m11:54:51.836638 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x779789d10c50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x779788b52fc0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x77978944e420>]}
+
+
+============================== 11:54:51.839703 | 0f8c0da8-4100-492a-ac54-1187c6cb95bd ==============================
+[0m11:54:51.839703 [info ] [MainThread]: Running with dbt=1.12.7
+[0m11:54:51.840157 [debug] [MainThread]: running dbt with arguments {'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'introspect': 'True', 'hints_enabled': 'True', 'cache_selected_only': 'False', 'no_print': 'None', 'log_format': 'default', 'use_colors': 'True', 'empty': 'None', 'log_cache_events': 'False', 'invocation_command': 'dbt init warehouse', 'quiet': 'False', 'write_json': 'True', 'use_experimental_parser': 'False', 'send_anonymous_usage_stats': 'True', 'version_check': 'True', 'maximum_seed_size_mib': '1', 'log_path': 'logs', 'static_parser': 'True', 'profiles_dir': '/home/ayoubberhili/.dbt', 'target_path': 'None', 'printer_width': '80', 'warn_error': 'None', 'indirect_selection': 'eager', 'partial_parse': 'True', 'debug': 'False', 'fail_fast': 'False'}
+[0m11:54:51.847166 [info ] [MainThread]: Creating dbt configuration folder at /home/ayoubberhili/.dbt
+[0m11:54:51.848204 [info ] [MainThread]: A project called warehouse already exists here.
+[0m11:54:51.849042 [debug] [MainThread]: Resource report: {"command_name": "init", "command_success": true, "command_wall_clock_time": 0.07735443, "process_in_blocks": "8", "process_kernel_time": 0.118905, "process_mem_max_rss": "107992", "process_out_blocks": "8", "process_user_time": 1.251003}
+[0m11:54:51.849464 [debug] [MainThread]: Command `dbt init` succeeded at 11:54:51.849385 after 0.08 seconds
+[0m11:54:51.849772 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x779788675280>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x779788fe77d0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x779787982600>]}
+[0m11:54:51.850110 [debug] [MainThread]: Flushing usage events
+[0m11:54:52.714271 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m16:17:08.224150 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7036163b7da0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x70361507f350>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x70361678fe60>]}
+
+
+============================== 16:17:08.237065 | 2a8c7b8f-36ca-49c4-a088-d1a535dee3db ==============================
+[0m16:17:08.237065 [info ] [MainThread]: Running with dbt=1.12.7
+[0m16:17:08.238292 [debug] [MainThread]: running dbt with arguments {'indirect_selection': 'eager', 'no_print': 'None', 'static_parser': 'True', 'version_check': 'True', 'log_path': 'logs', 'send_anonymous_usage_stats': 'True', 'target_path': 'None', 'cache_selected_only': 'False', 'warn_error': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'write_json': 'True', 'debug': 'False', 'hints_enabled': 'True', 'use_colors': 'True', 'profiles_dir': '/home/ayoubberhili/.dbt', 'maximum_seed_size_mib': '1', 'quiet': 'False', 'fail_fast': 'False', 'partial_parse': 'True', 'printer_width': '80', 'log_cache_events': 'False', 'invocation_command': 'dbt init warehouse', 'introspect': 'True', 'empty': 'None', 'use_experimental_parser': 'False', 'log_format': 'default'}
+[0m16:17:08.254486 [debug] [MainThread]: Starter project path: /home/ayoubberhili/Documents/M2 IIA/smart-energy-monitor/.venv/lib/python3.12/site-packages/dbt/include/starter_project
+[0m16:17:08.260669 [info ] [MainThread]: Setting up your profile.
+[0m16:18:09.826791 [debug] [MainThread]: Snowflake adapter: Setting snowflake.connector to ERROR (file logging only)
+[0m16:18:09.827686 [debug] [MainThread]: Snowflake adapter: Setting botocore to ERROR (file logging only)
+[0m16:18:09.828544 [debug] [MainThread]: Snowflake adapter: Setting boto3 to ERROR (file logging only)
+[0m16:22:35.018617 [info ] [MainThread]: Profile warehouse written to /home/ayoubberhili/.dbt/profiles.yml using target's profile_template.yml and your supplied values.
+[0m16:22:35.032431 [info ] [MainThread]: Running dbt debug to validate the project...
+[0m16:22:35.033629 [info ] [MainThread]: dbt version: 1.12.7
+[0m16:22:35.034461 [info ] [MainThread]: python version: 3.12.3
+[0m16:22:35.035118 [info ] [MainThread]: python path: /home/ayoubberhili/Documents/M2 IIA/smart-energy-monitor/.venv/bin/python3.12
+[0m16:22:35.035731 [info ] [MainThread]: os info: Linux-7.0.0-31-generic-x86_64-with-glibc2.39
+[0m16:22:35.131841 [info ] [MainThread]: Using profiles dir at /home/ayoubberhili/.dbt
+[0m16:22:35.132617 [info ] [MainThread]: Using profiles.yml file at /home/ayoubberhili/.dbt/profiles.yml
+[0m16:22:35.133221 [info ] [MainThread]: Using dbt_project.yml file at /home/ayoubberhili/Documents/M2 IIA/smart-energy-monitor/warehouse/dbt_project.yml
+[0m16:22:35.134349 [info ] [MainThread]: adapter type: snowflake
+[0m16:22:35.135013 [info ] [MainThread]: adapter version: 1.12.5
+[0m16:22:35.319887 [info ] [MainThread]: Configuration:
+[0m16:22:35.320663 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m16:22:35.321240 [info ] [MainThread]:   dbt_project.yml file [[32mOK found and valid[0m]
+[0m16:22:35.321858 [info ] [MainThread]: Required dependencies:
+[0m16:22:35.322486 [debug] [MainThread]: Executing "git --help"
+[0m16:22:35.335617 [debug] [MainThread]: STDOUT: "b"usage : git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--bare]\n           [--git-dir=<path>] [--work-tree=<path>] [--namespace=<name>]\n           [--config-env=<name>=<envvar>] <command> [<args>]\n\nCi-dessous les commandes Git habituelles dans diverses situations\xc2\xa0:\n\nd\xc3\xa9marrer une zone de travail (voir aussi\xc2\xa0: git help tutorial)\n   clone     Cloner un d\xc3\xa9p\xc3\xb4t dans un nouveau r\xc3\xa9pertoire\n   init      Cr\xc3\xa9er un d\xc3\xa9p\xc3\xb4t Git vide ou r\xc3\xa9initialiser un existant\n\ntravailler sur la modification actuelle (voir aussi\xc2\xa0: git help revisions)\n   add       Ajouter le contenu de fichiers dans l'index\n   mv        D\xc3\xa9placer ou renommer un fichier, un r\xc3\xa9pertoire, ou un lien symbolique\n   restore   Restaurer les fichiers l'arbre de travail\n   rm        Supprimer des fichiers de la copie de travail et de l'index\n\nexaminer l'historique et l'\xc3\xa9tat (voir aussi\xc2\xa0: git help revisions)\n   bisect    Trouver par recherche binaire la modification qui a introduit un bogue\n   diff      Afficher les changements entre les validations, entre validation et copie de travail, etc\n   grep      Afficher les lignes correspondant \xc3\xa0 un motif\n   log       Afficher l'historique des validations\n   show      Afficher diff\xc3\xa9rents types d'objets\n   status    Afficher l'\xc3\xa9tat de la copie de travail\n\nagrandir, marquer et modifier votre historique\n   branch    Lister, cr\xc3\xa9er ou supprimer des branches\n   commit    Enregistrer les modifications dans le d\xc3\xa9p\xc3\xb4t\n   merge     Fusionner deux ou plusieurs historiques de d\xc3\xa9veloppement ensemble\n   rebase    R\xc3\xa9application des commits sur le sommet de l'autre base\n   reset     R\xc3\xa9initialiser la HEAD courante \xc3\xa0 l'\xc3\xa9tat sp\xc3\xa9cifi\xc3\xa9\n   switch    Basculer de branche\n   tag       Cr\xc3\xa9er, lister, supprimer ou v\xc3\xa9rifier un objet d'\xc3\xa9tiquette sign\xc3\xa9 avec GPG\n\ncollaborer (voir aussi\xc2\xa0: git help workflows)\n   fetch     T\xc3\xa9l\xc3\xa9charger les objets et r\xc3\xa9f\xc3\xa9rences depuis un autre d\xc3\xa9p\xc3\xb4t\n   pull      Rapatrier et int\xc3\xa9grer un autre d\xc3\xa9p\xc3\xb4t ou une branche locale\n   push      Mettre \xc3\xa0 jour les r\xc3\xa9f\xc3\xa9rences distantes ainsi que les objets associ\xc3\xa9s\n\n'git help -a' et 'git help -g' listent les sous-commandes disponibles et\nquelques concepts. Voir 'git help <commande>' ou 'git help <concept>'\npour en lire plus \xc3\xa0 propos d'une commande sp\xc3\xa9cifique ou d'un concept.\nVoir 'git help git' pour un survol du syst\xc3\xa8me.\n""
+[0m16:22:35.336593 [debug] [MainThread]: STDERR: "b''"
+[0m16:22:35.337189 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m16:22:35.338264 [info ] [MainThread]: Connection:
+[0m16:22:35.339064 [info ] [MainThread]:   account: https://ippdtnn-zx79435.snowflakecomputing.com/
+[0m16:22:35.339884 [info ] [MainThread]:   user: ayoubflake27
+[0m16:22:35.340498 [info ] [MainThread]:   database: SMARTENERGY_DB
+[0m16:22:35.341103 [info ] [MainThread]:   warehouse: SMARTENERGY_WH
+[0m16:22:35.341702 [info ] [MainThread]:   role: SMARTENERGY_DEV_ROLE
+[0m16:22:35.342307 [info ] [MainThread]:   schema: SILVER
+[0m16:22:35.342992 [info ] [MainThread]:   authenticator: None
+[0m16:22:35.343588 [info ] [MainThread]:   oauth_client_id: None
+[0m16:22:35.344145 [info ] [MainThread]:   query_tag: None
+[0m16:22:35.344733 [info ] [MainThread]:   client_session_keep_alive: False
+[0m16:22:35.345279 [info ] [MainThread]:   host: None
+[0m16:22:35.345844 [info ] [MainThread]:   port: None
+[0m16:22:35.346468 [info ] [MainThread]:   proxy_host: None
+[0m16:22:35.347181 [info ] [MainThread]:   proxy_port: None
+[0m16:22:35.347903 [info ] [MainThread]:   protocol: None
+[0m16:22:35.348588 [info ] [MainThread]:   connect_retries: 1
+[0m16:22:35.349217 [info ] [MainThread]:   connect_timeout: None
+[0m16:22:35.349865 [info ] [MainThread]:   retry_on_database_errors: False
+[0m16:22:35.350638 [info ] [MainThread]:   retry_all: False
+[0m16:22:35.351170 [info ] [MainThread]:   insecure_mode: False
+[0m16:22:35.351737 [info ] [MainThread]:   reuse_connections: True
+[0m16:22:35.352255 [info ] [MainThread]:   s3_stage_vpce_dns_name: None
+[0m16:22:35.352839 [info ] [MainThread]:   workload_identity_provider: None
+[0m16:22:35.353359 [info ] [MainThread]:   workload_identity_entra_resource: None
+[0m16:22:35.353913 [info ] [MainThread]:   platform_detection_timeout_seconds: 0.0
+[0m16:22:35.354788 [info ] [MainThread]: Registered adapter: snowflake=1.12.5
+[0m16:22:35.566899 [debug] [MainThread]: Acquiring new snowflake connection 'debug'
+[0m16:22:35.570385 [debug] [MainThread]: Using snowflake connection "debug"
+[0m16:22:35.571046 [debug] [MainThread]: On debug: select 1 as id
+[0m16:22:35.571649 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m16:22:35.576964 [debug] [MainThread]: Snowflake adapter: Error running SQL: select 1 as id
+[0m16:22:35.577647 [debug] [MainThread]: Snowflake adapter: Rolling back transaction.
+[0m16:22:35.587570 [info ] [MainThread]:   Connection test: [[31mERROR[0m]
+
+[0m16:22:35.588494 [info ] [MainThread]: [31m1 check failed:[0m
+[0m16:22:35.589196 [info ] [MainThread]: dbt was unable to connect to the specified database.
+The database returned the following error:
+
+  >Database Error
+  251007: Configuration error: Configuration validation failed (1 issue(s)): account: Invalid character ':' in account identifier 'https://ippdtnn-zx79435.snowflakecomputing.com/'. Account identifiers may only contain letters, digits, '.', '-', and '_'.
+
+Check your database credentials and try again. For more information, visit:
+https://docs.getdbt.com/docs/configure-your-profile
+
+
+[0m16:22:35.590241 [info ] [MainThread]: Your new dbt project "warehouse" was created!
+Initialized new project in /home/ayoubberhili/Documents/M2 IIA/smart-energy-monitor/warehouse/warehouse
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m16:22:35.591152 [info ] [MainThread]: [31mYour profile may need adjustments. You can find the logs of `dbt debug` above[0m
+[0m16:22:35.593421 [debug] [MainThread]: Resource report: {"command_name": "init", "command_success": true, "command_wall_clock_time": 327.4996, "process_in_blocks": "23408", "process_kernel_time": 0.521482, "process_mem_max_rss": "223428", "process_out_blocks": "120", "process_user_time": 4.363673}
+[0m16:22:35.595695 [debug] [MainThread]: Command `dbt init` succeeded at 16:22:35.595302 after 327.50 seconds
+[0m16:22:35.597135 [debug] [MainThread]: Connection 'debug' was left open.
+[0m16:22:35.597945 [debug] [MainThread]: On debug: No close available on handle
+[0m16:22:35.598848 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7036163b7da0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7035cf9954c0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7035cf2b9c70>]}
+[0m16:22:35.599791 [debug] [MainThread]: Flushing usage events
+[0m16:22:36.350246 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m16:27:09.844485 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7398e7c4b110>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7398e75ed850>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7398e75ed280>]}
+
+
+============================== 16:27:09.849748 | 1eac02db-7f0a-40dd-a523-79f5d85ef81a ==============================
+[0m16:27:09.849748 [info ] [MainThread]: Running with dbt=1.12.7
+[0m16:27:09.850910 [debug] [MainThread]: running dbt with arguments {'log_cache_events': 'False', 'empty': 'None', 'log_format': 'default', 'no_print': 'None', 'warn_error': 'None', 'introspect': 'True', 'maximum_seed_size_mib': '1', 'use_colors': 'True', 'use_experimental_parser': 'False', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'log_path': 'logs', 'write_json': 'True', 'profiles_dir': '/home/ayoubberhili/.dbt', 'fail_fast': 'False', 'indirect_selection': 'eager', 'send_anonymous_usage_stats': 'True', 'hints_enabled': 'True', 'cache_selected_only': 'False', 'static_parser': 'True', 'quiet': 'False', 'partial_parse': 'True', 'debug': 'False', 'version_check': 'True', 'printer_width': '80', 'invocation_command': 'dbt init warehouse'}
+[0m16:27:09.872714 [debug] [MainThread]: Starter project path: /home/ayoubberhili/Documents/M2 IIA/smart-energy-monitor/.venv/lib/python3.12/site-packages/dbt/include/starter_project
+[0m16:27:09.879353 [info ] [MainThread]: Setting up your profile.
+[0m16:27:25.749549 [debug] [MainThread]: Snowflake adapter: Setting snowflake.connector to ERROR (file logging only)
+[0m16:27:25.750431 [debug] [MainThread]: Snowflake adapter: Setting botocore to ERROR (file logging only)
+[0m16:27:25.751060 [debug] [MainThread]: Snowflake adapter: Setting boto3 to ERROR (file logging only)
+[0m16:29:28.488068 [error] [MainThread]: [[31mERROR[0m]: Encountered an error:
+
+[0m16:29:28.500574 [error] [MainThread]: Traceback (most recent call last):
+  File "/home/ayoubberhili/Documents/M2 IIA/smart-energy-monitor/.venv/lib/python3.12/site-packages/dbt/cli/requires.py", line 198, in wrapper
+    result, success = func(*args, **kwargs)
+                      ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ayoubberhili/Documents/M2 IIA/smart-energy-monitor/.venv/lib/python3.12/site-packages/dbt/cli/requires.py", line 144, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ayoubberhili/Documents/M2 IIA/smart-energy-monitor/.venv/lib/python3.12/site-packages/dbt/cli/main.py", line 504, in init
+    results = task.run()
+              ^^^^^^^^^^
+  File "/home/ayoubberhili/Documents/M2 IIA/smart-energy-monitor/.venv/lib/python3.12/site-packages/dbt/task/init.py", line 363, in run
+    self.setup_profile(profile_name)
+  File "/home/ayoubberhili/Documents/M2 IIA/smart-energy-monitor/.venv/lib/python3.12/site-packages/dbt/task/init.py", line 265, in setup_profile
+    self.create_profile_from_target(adapter, profile_name=profile_name)
+  File "/home/ayoubberhili/Documents/M2 IIA/smart-energy-monitor/.venv/lib/python3.12/site-packages/dbt/task/init.py", line 182, in create_profile_from_target
+    self.create_profile_from_profile_template(profile_template, profile_name)
+  File "/home/ayoubberhili/Documents/M2 IIA/smart-energy-monitor/.venv/lib/python3.12/site-packages/dbt/task/init.py", line 166, in create_profile_from_profile_template
+    target = self.generate_target_from_input(prompts, initial_target)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ayoubberhili/Documents/M2 IIA/smart-energy-monitor/.venv/lib/python3.12/site-packages/dbt/task/init.py", line 132, in generate_target_from_input
+    target[key] = click.prompt(
+                  ^^^^^^^^^^^^^
+  File "/home/ayoubberhili/Documents/M2 IIA/smart-energy-monitor/.venv/lib/python3.12/site-packages/click/termui.py", line 262, in prompt
+    value = prompt_func(prompt)
+            ^^^^^^^^^^^^^^^^^^^
+  File "/home/ayoubberhili/Documents/M2 IIA/smart-energy-monitor/.venv/lib/python3.12/site-packages/click/termui.py", line 245, in prompt_func
+    raise Abort() from None
+click.exceptions.Abort
+
+[0m16:29:28.502356 [debug] [MainThread]: Resource report: {"command_name": "init", "command_success": false, "command_wall_clock_time": 138.81136, "process_in_blocks": "4488", "process_kernel_time": 0.427941, "process_mem_max_rss": "211696", "process_out_blocks": "80", "process_user_time": 3.984451}
+[0m16:29:28.503831 [debug] [MainThread]: Command `dbt init` failed at 16:29:28.503634 after 138.81 seconds
+[0m16:29:28.504516 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7398e7c4b110>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7398a0ae7110>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7398a0acd0d0>]}
+[0m16:29:28.505200 [debug] [MainThread]: Flushing usage events
+[0m16:29:29.316083 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m16:29:40.069249 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7300ee273500>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7300ef30c6e0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7300ee270aa0>]}
+
+
+============================== 16:29:40.074031 | 68487ff5-d782-44cb-9c4e-7db46481cda0 ==============================
+[0m16:29:40.074031 [info ] [MainThread]: Running with dbt=1.12.7
+[0m16:29:40.075080 [debug] [MainThread]: running dbt with arguments {'maximum_seed_size_mib': '1', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'no_print': 'None', 'use_colors': 'True', 'printer_width': '80', 'cache_selected_only': 'False', 'hints_enabled': 'True', 'debug': 'False', 'quiet': 'False', 'invocation_command': 'dbt init warehouse', 'partial_parse': 'True', 'log_format': 'default', 'introspect': 'True', 'write_json': 'True', 'send_anonymous_usage_stats': 'True', 'log_cache_events': 'False', 'log_path': 'logs', 'warn_error': 'None', 'use_experimental_parser': 'False', 'indirect_selection': 'eager', 'fail_fast': 'False', 'profiles_dir': '/home/ayoubberhili/.dbt', 'version_check': 'True', 'static_parser': 'True', 'target_path': 'None', 'empty': 'None'}
+[0m16:29:40.091714 [info ] [MainThread]: A project called warehouse already exists here.
+[0m16:29:40.094104 [debug] [MainThread]: Resource report: {"command_name": "init", "command_success": true, "command_wall_clock_time": 0.15582451, "process_in_blocks": "0", "process_kernel_time": 0.24415, "process_mem_max_rss": "108028", "process_out_blocks": "0", "process_user_time": 2.476672}
+[0m16:29:40.095222 [debug] [MainThread]: Command `dbt init` succeeded at 16:29:40.095002 after 0.16 seconds
+[0m16:29:40.096030 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7300ee22d430>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7300ee0ccb30>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7300eede8ef0>]}
+[0m16:29:40.096861 [debug] [MainThread]: Flushing usage events
+[0m16:29:40.999041 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m16:30:04.920839 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x76a4f2d65220>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x76a4f1799a30>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x76a4f29c9c40>]}
+
+
+============================== 16:30:04.925297 | 3ed1cfc4-7116-4d30-b006-dab4e60c6f2b ==============================
+[0m16:30:04.925297 [info ] [MainThread]: Running with dbt=1.12.7
+[0m16:30:04.926252 [debug] [MainThread]: running dbt with arguments {'log_cache_events': 'False', 'use_colors': 'True', 'log_path': 'logs', 'introspect': 'True', 'quiet': 'False', 'invocation_command': 'dbt init warehouse', 'partial_parse': 'True', 'warn_error': 'None', 'static_parser': 'True', 'maximum_seed_size_mib': '1', 'no_print': 'None', 'empty': 'None', 'send_anonymous_usage_stats': 'True', 'write_json': 'True', 'cache_selected_only': 'False', 'printer_width': '80', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'fail_fast': 'False', 'version_check': 'True', 'target_path': 'None', 'use_experimental_parser': 'False', 'profiles_dir': '/home/ayoubberhili/.dbt', 'debug': 'False', 'log_format': 'default', 'hints_enabled': 'True', 'indirect_selection': 'eager'}
+[0m16:30:04.941110 [debug] [MainThread]: Starter project path: /home/ayoubberhili/Documents/M2 IIA/smart-energy-monitor/.venv/lib/python3.12/site-packages/dbt/include/starter_project
+[0m16:30:04.946822 [info ] [MainThread]: Setting up your profile.
+[0m16:30:10.466907 [debug] [MainThread]: Snowflake adapter: Setting snowflake.connector to ERROR (file logging only)
+[0m16:30:10.467725 [debug] [MainThread]: Snowflake adapter: Setting botocore to ERROR (file logging only)
+[0m16:30:10.468574 [debug] [MainThread]: Snowflake adapter: Setting boto3 to ERROR (file logging only)
+[0m16:31:37.536622 [info ] [MainThread]: Profile warehouse written to /home/ayoubberhili/.dbt/profiles.yml using target's profile_template.yml and your supplied values.
+[0m16:31:37.546970 [info ] [MainThread]: Running dbt debug to validate the project...
+[0m16:31:37.548057 [info ] [MainThread]: dbt version: 1.12.7
+[0m16:31:37.548692 [info ] [MainThread]: python version: 3.12.3
+[0m16:31:37.549332 [info ] [MainThread]: python path: /home/ayoubberhili/Documents/M2 IIA/smart-energy-monitor/.venv/bin/python3.12
+[0m16:31:37.549977 [info ] [MainThread]: os info: Linux-7.0.0-31-generic-x86_64-with-glibc2.39
+[0m16:31:37.644284 [info ] [MainThread]: Using profiles dir at /home/ayoubberhili/.dbt
+[0m16:31:37.645071 [info ] [MainThread]: Using profiles.yml file at /home/ayoubberhili/.dbt/profiles.yml
+[0m16:31:37.645718 [info ] [MainThread]: Using dbt_project.yml file at /home/ayoubberhili/Documents/M2 IIA/smart-energy-monitor/warehouse/dbt_project.yml
+[0m16:31:37.646876 [info ] [MainThread]: adapter type: snowflake
+[0m16:31:37.647628 [info ] [MainThread]: adapter version: 1.12.5
+[0m16:31:37.829296 [info ] [MainThread]: Configuration:
+[0m16:31:37.830135 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m16:31:37.830838 [info ] [MainThread]:   dbt_project.yml file [[32mOK found and valid[0m]
+[0m16:31:37.831476 [info ] [MainThread]: Required dependencies:
+[0m16:31:37.832128 [debug] [MainThread]: Executing "git --help"
+[0m16:31:37.836141 [debug] [MainThread]: STDOUT: "b"usage : git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--bare]\n           [--git-dir=<path>] [--work-tree=<path>] [--namespace=<name>]\n           [--config-env=<name>=<envvar>] <command> [<args>]\n\nCi-dessous les commandes Git habituelles dans diverses situations\xc2\xa0:\n\nd\xc3\xa9marrer une zone de travail (voir aussi\xc2\xa0: git help tutorial)\n   clone     Cloner un d\xc3\xa9p\xc3\xb4t dans un nouveau r\xc3\xa9pertoire\n   init      Cr\xc3\xa9er un d\xc3\xa9p\xc3\xb4t Git vide ou r\xc3\xa9initialiser un existant\n\ntravailler sur la modification actuelle (voir aussi\xc2\xa0: git help revisions)\n   add       Ajouter le contenu de fichiers dans l'index\n   mv        D\xc3\xa9placer ou renommer un fichier, un r\xc3\xa9pertoire, ou un lien symbolique\n   restore   Restaurer les fichiers l'arbre de travail\n   rm        Supprimer des fichiers de la copie de travail et de l'index\n\nexaminer l'historique et l'\xc3\xa9tat (voir aussi\xc2\xa0: git help revisions)\n   bisect    Trouver par recherche binaire la modification qui a introduit un bogue\n   diff      Afficher les changements entre les validations, entre validation et copie de travail, etc\n   grep      Afficher les lignes correspondant \xc3\xa0 un motif\n   log       Afficher l'historique des validations\n   show      Afficher diff\xc3\xa9rents types d'objets\n   status    Afficher l'\xc3\xa9tat de la copie de travail\n\nagrandir, marquer et modifier votre historique\n   branch    Lister, cr\xc3\xa9er ou supprimer des branches\n   commit    Enregistrer les modifications dans le d\xc3\xa9p\xc3\xb4t\n   merge     Fusionner deux ou plusieurs historiques de d\xc3\xa9veloppement ensemble\n   rebase    R\xc3\xa9application des commits sur le sommet de l'autre base\n   reset     R\xc3\xa9initialiser la HEAD courante \xc3\xa0 l'\xc3\xa9tat sp\xc3\xa9cifi\xc3\xa9\n   switch    Basculer de branche\n   tag       Cr\xc3\xa9er, lister, supprimer ou v\xc3\xa9rifier un objet d'\xc3\xa9tiquette sign\xc3\xa9 avec GPG\n\ncollaborer (voir aussi\xc2\xa0: git help workflows)\n   fetch     T\xc3\xa9l\xc3\xa9charger les objets et r\xc3\xa9f\xc3\xa9rences depuis un autre d\xc3\xa9p\xc3\xb4t\n   pull      Rapatrier et int\xc3\xa9grer un autre d\xc3\xa9p\xc3\xb4t ou une branche locale\n   push      Mettre \xc3\xa0 jour les r\xc3\xa9f\xc3\xa9rences distantes ainsi que les objets associ\xc3\xa9s\n\n'git help -a' et 'git help -g' listent les sous-commandes disponibles et\nquelques concepts. Voir 'git help <commande>' ou 'git help <concept>'\npour en lire plus \xc3\xa0 propos d'une commande sp\xc3\xa9cifique ou d'un concept.\nVoir 'git help git' pour un survol du syst\xc3\xa8me.\n""
+[0m16:31:37.836939 [debug] [MainThread]: STDERR: "b''"
+[0m16:31:37.837581 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m16:31:37.838199 [info ] [MainThread]: Connection:
+[0m16:31:37.838990 [info ] [MainThread]:   account: https://ippdtnn-zx79435.snowflakecomputing.com/
+[0m16:31:37.839877 [info ] [MainThread]:   user: ayoubflake27
+[0m16:31:37.840678 [info ] [MainThread]:   database: SMARTENERGY_DB
+[0m16:31:37.841430 [info ] [MainThread]:   warehouse: SMARTENERGY_WH
+[0m16:31:37.842162 [info ] [MainThread]:   role: SMARTENERGY_DEV_ROLE
+[0m16:31:37.842766 [info ] [MainThread]:   schema: SILVER
+[0m16:31:37.843681 [info ] [MainThread]:   authenticator: None
+[0m16:31:37.844443 [info ] [MainThread]:   oauth_client_id: None
+[0m16:31:37.845018 [info ] [MainThread]:   query_tag: None
+[0m16:31:37.845563 [info ] [MainThread]:   client_session_keep_alive: False
+[0m16:31:37.846086 [info ] [MainThread]:   host: None
+[0m16:31:37.846632 [info ] [MainThread]:   port: None
+[0m16:31:37.847164 [info ] [MainThread]:   proxy_host: None
+[0m16:31:37.847725 [info ] [MainThread]:   proxy_port: None
+[0m16:31:37.848275 [info ] [MainThread]:   protocol: None
+[0m16:31:37.848893 [info ] [MainThread]:   connect_retries: 1
+[0m16:31:37.849621 [info ] [MainThread]:   connect_timeout: None
+[0m16:31:37.850327 [info ] [MainThread]:   retry_on_database_errors: False
+[0m16:31:37.851152 [info ] [MainThread]:   retry_all: False
+[0m16:31:37.851866 [info ] [MainThread]:   insecure_mode: False
+[0m16:31:37.852621 [info ] [MainThread]:   reuse_connections: True
+[0m16:31:37.853347 [info ] [MainThread]:   s3_stage_vpce_dns_name: None
+[0m16:31:37.854089 [info ] [MainThread]:   workload_identity_provider: None
+[0m16:31:37.854929 [info ] [MainThread]:   workload_identity_entra_resource: None
+[0m16:31:37.855795 [info ] [MainThread]:   platform_detection_timeout_seconds: 0.0
+[0m16:31:37.856966 [info ] [MainThread]: Registered adapter: snowflake=1.12.5
+[0m16:31:38.103423 [debug] [MainThread]: Acquiring new snowflake connection 'debug'
+[0m16:31:38.106732 [debug] [MainThread]: Using snowflake connection "debug"
+[0m16:31:38.107403 [debug] [MainThread]: On debug: select 1 as id
+[0m16:31:38.107949 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m16:31:38.112574 [debug] [MainThread]: Snowflake adapter: Error running SQL: select 1 as id
+[0m16:31:38.113218 [debug] [MainThread]: Snowflake adapter: Rolling back transaction.
+[0m16:31:38.124780 [info ] [MainThread]:   Connection test: [[31mERROR[0m]
+
+[0m16:31:38.125836 [info ] [MainThread]: [31m1 check failed:[0m
+[0m16:31:38.126889 [info ] [MainThread]: dbt was unable to connect to the specified database.
+The database returned the following error:
+
+  >Database Error
+  251007: Configuration error: Configuration validation failed (1 issue(s)): account: Invalid character ':' in account identifier 'https://ippdtnn-zx79435.snowflakecomputing.com/'. Account identifiers may only contain letters, digits, '.', '-', and '_'.
+
+Check your database credentials and try again. For more information, visit:
+https://docs.getdbt.com/docs/configure-your-profile
+
+
+[0m16:31:38.127951 [info ] [MainThread]: Your new dbt project "warehouse" was created!
+Initialized new project in /home/ayoubberhili/Documents/M2 IIA/smart-energy-monitor/warehouse/warehouse
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m16:31:38.128820 [info ] [MainThread]: [31mYour profile may need adjustments. You can find the logs of `dbt debug` above[0m
+[0m16:31:38.130596 [debug] [MainThread]: Resource report: {"command_name": "init", "command_success": true, "command_wall_clock_time": 93.3384, "process_in_blocks": "768", "process_kernel_time": 0.482688, "process_mem_max_rss": "223792", "process_out_blocks": "96", "process_user_time": 4.371127}
+[0m16:31:38.132016 [debug] [MainThread]: Command `dbt init` succeeded at 16:31:38.131826 after 93.34 seconds
+[0m16:31:38.132725 [debug] [MainThread]: Connection 'debug' was left open.
+[0m16:31:38.133431 [debug] [MainThread]: On debug: No close available on handle
+[0m16:31:38.134104 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x76a4f28465a0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x76a4f215b9e0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x76a4abff3530>]}
+[0m16:31:38.134956 [debug] [MainThread]: Flushing usage events
+[0m16:31:39.061876 [debug] [MainThread]: An error was encountered while trying to flush usage events

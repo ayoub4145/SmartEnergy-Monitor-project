@@ -1,0 +1,30 @@
+version: 2
+
+models:
+  - name: energy_features
+    description: "Features énergétiques agrégées sur des fenêtres de 10 minutes."
+
+    columns:
+      - name: WINDOW_START
+        description: "Début de la fenêtre temporelle de 10 minutes."
+        data_tests:
+          - not_null
+          - unique
+      - name: AVG_ACTIVE_POWER
+        description: "Puissance active moyenne. Peut être NULL si aucune mesure valide n'est disponible."
+      - name: MAX_ACTIVE_POWER
+        description: "Puissance active maximale."
+
+      - name: MIN_ACTIVE_POWER
+        description: "Puissance active minimale."
+
+      - name: AVG_VOLTAGE
+        description: "Tension moyenne."
+
+      - name: AVG_INTENSITY
+        description: "Intensité moyenne."
+
+      - name: ACTIVE_POWER_COMPLETENESS
+        description: "Proportion de mesures valides de puissance active."
+        data_tests:
+          - not_null

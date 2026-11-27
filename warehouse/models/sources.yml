@@ -1,0 +1,9 @@
+version: 2
+
+sources:
+  - name: bronze
+    database: SMARTENERGY_DB
+    schema: BRONZE
+
+    tables:
+      - name: RAW_ENERGY_CONSUMPTION_RAW
