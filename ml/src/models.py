@@ -3,7 +3,7 @@ import numpy as np
 from sklearn.base import BaseEstimator, OutlierMixin
 from sklearn.ensemble import IsolationForest
 from sklearn.neighbors import LocalOutlierFactor
-from sklearn.preprocessing import StandardScaler
+from sklearn.preprocessing import StandardScaler, RobustScaler
 from sklearn.compose import ColumnTransformer
 from sklearn.pipeline import Pipeline
 from sklearn.utils.validation import check_is_fitted
@@ -12,10 +12,35 @@ from ml.src.features import TEMPORAL_FEATURES
 
 
 class ZScoreDetector(OutlierMixin, BaseEstimator):
-    """Détecteur d'anomalies basé sur le Z-score maximal absolu."""
+    """Détecteur statistique basé sur les écarts standardisés."""
 
-    def __init__(self, contamination=0.01):
+    def __init__(
+        self,
+        contamination=0.01,
+        aggregation="max",
+        scaling="standard"
+    ):
         self.contamination = contamination
+        self.aggregation = aggregation
+        self.scaling = scaling
+
+    def _aggregate_scores(self, Z):
+        """Agrège les écarts standardisés."""
+
+        absolute_scores = np.abs(Z)
+
+        if self.aggregation == "max":
+            return absolute_scores.max(axis=1)
+
+        elif self.aggregation == "mean":
+            return absolute_scores.mean(axis=1)
+
+        elif self.aggregation == "rms":
+            return np.sqrt(np.mean(Z ** 2, axis=1))
+
+        raise ValueError(
+            f"Agrégation inconnue : {self.aggregation}"
+        )
 
     def fit(self, X, y=None):
         """Apprend les statistiques et calibre le seuil."""
@@ -23,10 +48,20 @@ class ZScoreDetector(OutlierMixin, BaseEstimator):
         if not 0 < self.contamination <= 0.5:
             raise ValueError("Contamination invalide.")
 
-        self.scaler_ = StandardScaler()
+        if self.scaling == "standard":
+            self.scaler_ = StandardScaler()
+
+        elif self.scaling == "robust":
+            self.scaler_ = RobustScaler()
+
+        else:
+            raise ValueError(
+                f"Standardisation inconnue : {self.scaling}"
+            )
+
         Z = self.scaler_.fit_transform(X)
 
-        scores = np.abs(Z).max(axis=1)
+        scores = self._aggregate_scores(Z)
 
         self.threshold_ = np.quantile(
             scores,
@@ -40,11 +75,14 @@ class ZScoreDetector(OutlierMixin, BaseEstimator):
     def score_samples(self, X):
         """Retourne les scores selon la convention scikit-learn."""
 
-        check_is_fitted(self, ["scaler_", "threshold_"])
+        check_is_fitted(
+            self,
+            ["scaler_", "threshold_"]
+        )
 
         Z = self.scaler_.transform(X)
 
-        return -np.abs(Z).max(axis=1)
+        return -self._aggregate_scores(Z)
 
     def decision_function(self, X):
         """Calcule les scores relatifs au seuil."""

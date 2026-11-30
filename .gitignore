@@ -18,3 +18,9 @@ mlartifacts/
 # dbt
 warehouse/target/
 warehouse/logs/
+
+# MLflow local tracking
+ml/mlflow.db
+ml/mlflow.db-*
+mlruns/
+mlartifacts/
