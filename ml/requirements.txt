@@ -1,0 +1,28 @@
+# Python 3.11.9
+
+# Manipulation des données
+numpy==2.4.6
+pandas==3.1.1
+scipy==1.17.1
+
+# Machine Learning
+scikit-learn==1.9.1
+joblib==1.6.0
+
+# MLOps
+mlflow==3.18.0
+
+# Connexion et intégration Snowflake
+snowflake-connector-python[pandas]==5.2.0
+python-dotenv==1.2.4
+pyarrow==26.0.1
+
+# Visualisation
+matplotlib==3.11.2
+seaborn==0.13.2
+
+# Notebooks
+ipykernel==7.4.0
+
+# Tests unitaires
+pytest==9.2.0
