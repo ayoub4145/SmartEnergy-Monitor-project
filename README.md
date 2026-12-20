@@ -1,4 +1,4 @@
-#  SmartEnergy Monitor
+# SmartEnergy Monitor
 
 ### Household Electricity Consumption Anomaly Detection
 
@@ -6,7 +6,7 @@ SmartEnergy Monitor is a collaborative data and machine learning project designe
 
 The project uses historical electricity consumption data to build a complete pipeline, from raw data ingestion to anomaly detection and visualization.
 
-##  Project Objectives
+## Project Objectives
 
 - Ingest household electricity consumption data.
 - Build a scalable data pipeline using Snowflake.
@@ -17,7 +17,7 @@ The project uses historical electricity consumption data to build a complete pip
 - Track machine learning experiments using MLflow.
 - Expose anomaly detection results through an API and dashboard.
 
-##  Architecture
+## Architecture
 
 ```text
                  UCI DATASET
@@ -56,7 +56,7 @@ The project uses historical electricity consumption data to build a complete pip
                      Streamlit
 ```
 
-##  Technologies
+## Technologies
 
 | Category | Technologies |
 |---|---|
@@ -70,7 +70,7 @@ The project uses historical electricity consumption data to build a complete pip
 | Dashboard | Streamlit, Plotly |
 | Version Control | Git, GitHub |
 
-##  Dataset
+## Dataset
 
 **Individual Household Electric Power Consumption**
 
@@ -90,53 +90,53 @@ Main variables:
 
 The original dataset contains missing measurements represented by `?`.
 
-It does not provide ground-truth anomaly labels. Synthetic anomalies will therefore be used for model evaluation and must be clearly distinguished from real observations.
+It does not provide ground-truth anomaly labels. Synthetic anomalies were therefore used for model evaluation and are clearly distinguished from real observations.
 
-##  Project Structure
+## Project Structure
 
 ```text
-smart-energy-monitor/
+SmartEnergy-Monitor-project/
 │
-├── data/
-│   └── raw/
-│
-├── ingestion/
-│   ├── __init__.py
+├── ingestion/                 # Python ingestion into Snowflake (Bronze)
 │   ├── connection.py
 │   └── load_data.py
 │
-├── warehouse/
+├── warehouse/                 # dbt project (Silver, Gold, ML views)
 │   ├── dbt_project.yml
 │   ├── models/
 │   │   ├── sources.yml
-│   │   ├── silver/
-│   │   │   └── stg_energy_consumption.sql
-│   │   ├── gold/
-│   │   │   ├── energy_features.sql
-│   │   │   └── schema.yml
-│   │   └── ml/
-│   │       └── energy_training_dataset.sql
-│   │
-│   └── macros/
-│       └── generate_schema_name.sql
+│   │   ├── silver/stg_energy_consumption.sql
+│   │   ├── gold/energy_features.sql
+│   │   └── ml/energy_training_dataset.sql
+│   └── macros/generate_schema_name.sql
 │
-├── ml/
+├── ml/                        # Anomaly detection and MLOps
+│   ├── src/                   # features, models, training, prediction, Snowflake export
+│   ├── notebooks/             # EDA, experiments, evaluation, integration
+│   ├── models/                # final model artifact and manifest
+│   ├── reports/               # exported MLflow runs
+│   ├── tests/
+│   └── requirements.txt
 │
-├── api/
+├── backend/                   # FastAPI application
+│   ├── main.py                # endpoints
+│   ├── repository.py          # Snowflake queries
+│   ├── model_service.py       # model loading and prediction
+│   ├── tests/                 # unit and Snowflake integration tests
+│   ├── requirements.txt
+│   └── README.md
 │
-├── dashboard/
-│
-├── tests/
-│
-├── docs/
+├── dashboard/                 # Streamlit + Plotly dashboard
+│   ├── app.py
+│   └── api_client.py
 │
 ├── .env.example
 ├── .gitignore
-├── requirements.txt
+├── requirements.txt           # data engineering dependencies (dbt)
 └── README.md
 ```
 
-##  Data Engineering Pipeline
+## Data Engineering Pipeline
 
 The project follows a Medallion Architecture.
 
@@ -193,29 +193,35 @@ Main view:
 
 This view excludes windows without valid average active power measurements.
 
-##  Machine Learning
+## Machine Learning
 
-Planned anomaly detection approaches:
+Three anomaly detection approaches were implemented and compared:
 
 - Isolation Forest
 - Local Outlier Factor (LOF)
 - Z-score
 
-MLflow will be used to track:
-- Model parameters.
-- Experiments.
-- Evaluation metrics.
-- Model versions.
+Since the original dataset has no anomaly labels, synthetic anomalies were injected for evaluation (power spikes, power drops, voltage shifts, power instability, multivariate anomalies).
 
-Since the original dataset has no anomaly labels, synthetic anomalies will be introduced for evaluation.
+The final model is **LOF** (`n_neighbors=50`, Manhattan distance), with a threshold calibrated for a 1% alert rate.
 
-##  Installation
+| Test metric | Value |
+|---|---|
+| Precision | 0.749 |
+| Recall | 0.653 |
+| F1-score | 0.698 |
+| ROC AUC | 0.959 |
+| Average precision | 0.765 |
+
+MLflow is used to track parameters, metrics and runs. The final artifact is stored in `ml/models/anomaly_pipeline.joblib` with its metadata in `ml/models/model_manifest.json`.
+
+## Installation
 
 ### 1. Clone the repository
 
 ```bash
-git clone <REPOSITORY_URL>
-cd smart-energy-monitor
+git clone https://github.com/ayoub4145/SmartEnergy-Monitor-project.git
+cd SmartEnergy-Monitor-project
 ```
 
 ### 2. Create a virtual environment
@@ -228,8 +234,11 @@ source .venv/bin/activate
 ### 3. Install dependencies
 
 ```bash
-pip install -r requirements.txt
+pip install -r requirements.txt           # data engineering (dbt)
+pip install -r backend/requirements.txt   # ML, API and dashboard
 ```
+
+The final model requires `scikit-learn==1.9.1` (pinned in `ml/requirements.txt`).
 
 ### 4. Configure environment variables
 
@@ -249,7 +258,7 @@ SNOWFLAKE_ROLE=SMARTENERGY_DEV_ROLE
 
 Never commit `.env` or expose credentials.
 
-## ❄️ Snowflake Configuration
+## Snowflake Configuration
 
 The project uses the following Snowflake resources:
 
@@ -265,7 +274,7 @@ The project uses the following Snowflake resources:
 
 Each team member should use their own Snowflake credentials.
 
-##  Running the Pipeline
+## Running the Pipeline
 
 ### Python ingestion
 
@@ -323,18 +332,57 @@ The main interface between Data Engineering and Machine Learning is:
 
 `SMARTENERGY_DB.ML.ENERGY_TRAINING_DATASET`
 
-The ML component will produce anomaly detection results for:
+The ML component writes anomaly detection results to:
 
 `SMARTENERGY_DB.ML.ANOMALY_RESULTS`
 
-##  Security
+### Anomaly detection pipeline
+
+Score the validation and test periods with the final model and write the results to Snowflake:
+
+```bash
+python -m ml.src.pipeline --write
+```
+
+## Running the API and Dashboard
+
+Prerequisites: a `.env` file filled from `.env.example`, and anomaly results written by the pipeline above.
+
+```bash
+# API (interactive documentation: http://localhost:8000/docs)
+uvicorn backend.main:app --reload
+
+# Dashboard, in a second terminal (http://localhost:8501)
+streamlit run dashboard/app.py
+```
+
+Main endpoints:
+
+| Method | Route | Purpose |
+|---|---|---|
+| GET | `/health` | API and model status (`?check_snowflake=true` also tests Snowflake) |
+| GET | `/consumption` | Gold layer consumption |
+| GET | `/anomalies` | Anomaly detection history |
+| GET | `/anomalies/summary` | Volume and alert rate per split |
+| POST | `/predict` | Anomaly score for 10-minute windows |
+| GET | `/model/info` | Final model metadata |
+
+Tests:
+
+```bash
+pytest backend/tests -q
+```
+
+Integration tests run against Snowflake when a `.env` is present, and are skipped otherwise. See `backend/README.md` for details.
+
+## Security
 
 - Never commit `.env`.
 - Never commit passwords or Snowflake credentials.
 - Use individual Snowflake accounts for team members.
 - Use Git branches and pull requests for collaborative development.
 
-##  Project Status
+## Project Status
 
 | Component | Status |
 |---|---|
@@ -344,14 +392,15 @@ The ML component will produce anomaly detection results for:
 | Silver layer | Completed |
 | Gold layer | Completed |
 | ML training dataset | Completed |
-| Anomaly detection models | In progress |
-| MLflow integration | Planned |
-| FastAPI | Planned |
-| Streamlit dashboard | Planned |
+| Anomaly detection models | Completed |
+| MLflow integration | Completed |
+| FastAPI | Completed |
+| Streamlit dashboard | Completed |
 
-##  Documentation
+## Documentation
 
-Technical documentation and pipeline implementation details are available in the `docs/` directory.
+- API and dashboard: `backend/README.md`
+- Machine learning notebooks: `ml/notebooks/README.md`
 
 ---
 
