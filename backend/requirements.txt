@@ -1,0 +1,11 @@
+# API + dashboard (Membre 3). À installer en plus de ml/requirements.txt,
+# qui fixe scikit-learn==1.9.1 (version exigée par le modèle).
+-r ../ml/requirements.txt
+
+fastapi>=0.115
+uvicorn[standard]>=0.30
+httpx>=0.27          # TestClient FastAPI
+
+streamlit>=1.40
+plotly>=5.24
+requests>=2.32
