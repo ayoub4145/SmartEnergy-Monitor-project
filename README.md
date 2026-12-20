@@ -1,4 +1,4 @@
-# ⚡ SmartEnergy Monitor
+#  SmartEnergy Monitor
 
 ### Household Electricity Consumption Anomaly Detection
 
@@ -6,7 +6,7 @@ SmartEnergy Monitor is a collaborative data and machine learning project designe
 
 The project uses historical electricity consumption data to build a complete pipeline, from raw data ingestion to anomaly detection and visualization.
 
-## 🎯 Project Objectives
+##  Project Objectives
 
 - Ingest household electricity consumption data.
 - Build a scalable data pipeline using Snowflake.
@@ -17,7 +17,7 @@ The project uses historical electricity consumption data to build a complete pip
 - Track machine learning experiments using MLflow.
 - Expose anomaly detection results through an API and dashboard.
 
-## 🏗️ Architecture
+##  Architecture
 
 ```text
                  UCI DATASET
@@ -56,7 +56,7 @@ The project uses historical electricity consumption data to build a complete pip
                      Streamlit
 ```
 
-## 🛠️ Technologies
+##  Technologies
 
 | Category | Technologies |
 |---|---|
@@ -70,7 +70,7 @@ The project uses historical electricity consumption data to build a complete pip
 | Dashboard | Streamlit, Plotly |
 | Version Control | Git, GitHub |
 
-## 📊 Dataset
+##  Dataset
 
 **Individual Household Electric Power Consumption**
 
@@ -92,7 +92,7 @@ The original dataset contains missing measurements represented by `?`.
 
 It does not provide ground-truth anomaly labels. Synthetic anomalies will therefore be used for model evaluation and must be clearly distinguished from real observations.
 
-## 🗂️ Project Structure
+##  Project Structure
 
 ```text
 smart-energy-monitor/
@@ -136,7 +136,7 @@ smart-energy-monitor/
 └── README.md
 ```
 
-## 🔄 Data Engineering Pipeline
+##  Data Engineering Pipeline
 
 The project follows a Medallion Architecture.
 
@@ -193,7 +193,7 @@ Main view:
 
 This view excludes windows without valid average active power measurements.
 
-## 🤖 Machine Learning
+##  Machine Learning
 
 Planned anomaly detection approaches:
 
@@ -209,7 +209,7 @@ MLflow will be used to track:
 
 Since the original dataset has no anomaly labels, synthetic anomalies will be introduced for evaluation.
 
-## ⚙️ Installation
+##  Installation
 
 ### 1. Clone the repository
 
@@ -265,7 +265,7 @@ The project uses the following Snowflake resources:
 
 Each team member should use their own Snowflake credentials.
 
-## 🚀 Running the Pipeline
+##  Running the Pipeline
 
 ### Python ingestion
 
@@ -317,16 +317,6 @@ Generate dbt documentation:
 dbt docs generate --project-dir warehouse
 ```
 
-## 👥 Team Organization
-
-The project is divided into three main responsibilities.
-
-| Component | Responsibility |
-|---|---|
-| Data Engineering | Python ingestion, Snowflake, dbt, data quality and feature preparation |
-| ML / MLOps | Anomaly detection, model evaluation and MLflow |
-| Backend / UI | FastAPI, Streamlit and visualization |
-
 ### Data Exchange
 
 The main interface between Data Engineering and Machine Learning is:
@@ -337,14 +327,14 @@ The ML component will produce anomaly detection results for:
 
 `SMARTENERGY_DB.ML.ANOMALY_RESULTS`
 
-## 🔒 Security
+##  Security
 
 - Never commit `.env`.
 - Never commit passwords or Snowflake credentials.
 - Use individual Snowflake accounts for team members.
 - Use Git branches and pull requests for collaborative development.
 
-## 📌 Project Status
+##  Project Status
 
 | Component | Status |
 |---|---|
@@ -359,7 +349,7 @@ The ML component will produce anomaly detection results for:
 | FastAPI | Planned |
 | Streamlit dashboard | Planned |
 
-## 📚 Documentation
+##  Documentation
 
 Technical documentation and pipeline implementation details are available in the `docs/` directory.
 
