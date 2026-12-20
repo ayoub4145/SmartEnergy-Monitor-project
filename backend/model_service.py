@@ -1,4 +1,4 @@
-"""Chargement du modèle final (Membre 2) et prédictions à la demande."""
+"""Chargement du modèle final et prédictions à la demande."""
 
 from __future__ import annotations
 
@@ -13,7 +13,7 @@ from backend.config import Settings
 
 
 def _default_loader(path: Path) -> dict:
-    # Réutilise la validation du Membre 2 (structure, seuil, version scikit-learn).
+    # Réutilise la validation de ml.src.predict (structure, seuil, version scikit-learn).
     from ml.src.predict import load_model
 
     return load_model(path)
@@ -88,7 +88,7 @@ class ModelService:
     # --- expériences MLflow ----------------------------------------------
 
     def experiments(self, stage: str | None = None) -> pd.DataFrame:
-        """Runs MLflow exportés par le Membre 2 (ml/reports/mlflow_experiments.csv)."""
+        """Runs MLflow exportés (ml/reports/mlflow_experiments.csv)."""
 
         path = self.settings.experiments_path
         if not path.is_file():

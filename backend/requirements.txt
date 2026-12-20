@@ -1,4 +1,4 @@
-# API + dashboard (Membre 3). À installer en plus de ml/requirements.txt,
+# API + dashboard. À installer en plus de ml/requirements.txt,
 # qui fixe scikit-learn==1.9.1 (version exigée par le modèle).
 -r ../ml/requirements.txt
 

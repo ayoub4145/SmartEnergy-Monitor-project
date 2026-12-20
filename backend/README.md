@@ -1,7 +1,7 @@
-# Backend API et dashboard (Membre 3)
+# Backend API et dashboard 
 
-API FastAPI qui expose le modèle final du Membre 2 (LOF v1.0.0) et les données
-Snowflake (couche Gold du Membre 1, résultats de détection du Membre 2), et
+API FastAPI qui expose le modèle final de détection (LOF v1.0.0) et les données
+Snowflake (couche Gold et résultats de détection), et
 dashboard Streamlit + Plotly qui consomme cette API.
 
 ```
@@ -31,7 +31,7 @@ streamlit run dashboard/app.py
 ```
 
 Les résultats d'anomalies doivent avoir été écrits au préalable par le pipeline
-du Membre 2 : `python -m ml.src.pipeline --write`.
+du pipeline ML : `python -m ml.src.pipeline --write`.
 
 ## Endpoints
 

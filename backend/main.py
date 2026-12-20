@@ -143,7 +143,7 @@ def create_app(
 
     @app.get("/model/info", tags=["Modèle"])
     def model_info(service: ModelService = Depends(get_model_service)):
-        """Métadonnées du modèle final (manifest MLflow du Membre 2)."""
+        """Métadonnées du modèle final (manifest MLflow)."""
         try:
             manifest = service.manifest()
         except FileNotFoundError as exc:
